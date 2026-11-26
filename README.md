@@ -1,4 +1,3 @@
-```html
 <h1>
   <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30" alt="Smiling face with sunglasses" />
   Hi, I'm Ahmed Hany
@@ -54,4 +53,3 @@
     <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
-```
