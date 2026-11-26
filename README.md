@@ -1,13 +1,14 @@
+```html
 <h1>
-  <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30" alt="وجه مبتسم بنظارة شمسية" />
-  أهلاً، أنا أحمد هاني
+  <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30" alt="Smiling face with sunglasses" />
+  Hi, I'm Ahmed Hany
 </h1>
 
 <p>
-  Full-Stack Developer مهتم ببناء تطبيقات ويب متكاملة، من الواجهات الأمامية إلى الخدمات الخلفية.
+  I'm a Full-Stack Developer interested in building complete web applications, from frontend interfaces to backend services.
 </p>
 
-<h3>التقنيات والأدوات</h3>
+<h3>Technologies and Tools</h3>
 
 <p><b>Frontend</b></p>
 <p>
@@ -22,7 +23,7 @@
 
 <p><b>APIs</b></p>
 <p>
-  أستخدم Fetch API للتعامل مع واجهات البرمجة (APIs).
+  I use the Fetch API to work with APIs.
 </p>
 
 <p><b>Backend</b></p>
@@ -41,15 +42,16 @@
 
 <p><b>AI Tools</b></p>
 <p>
-  أستخدم أدوات الذكاء الاصطناعي للمساعدة في تطوير الواجهات الأمامية.
+  I use AI tools to help with frontend development.
 </p>
 
-<h3>مشاريعي</h3>
-<p>قريبًا سأضيف مشاريعي هنا.</p>
+<h3>Projects</h3>
+<p>Coming soon — I'll add my projects here.</p>
 
-<h3>تواصل معي</h3>
+<h3>Connect with me</h3>
 <p>
   <a href="https://github.com/ahmedhany6989-stack">
     <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
+```
